@@ -1,5 +1,11 @@
 # HB2 Translation Workflow Demo
 
+Portfolio project by **Kohei Hayashi**.
+
+![Synthetic translation request preview with the reference number and price masked.](docs/demo.png)
+
+*Rendered from the offline demo output; not a screenshot of the native app.*
+
 **See what leaves your device before you approve a translation.** This offline demo uses a synthetic booking email. It masks a reference number and a price, shows the full outgoing request, then restores both values in the Japanese result.
 
 ## Try it in 30 seconds

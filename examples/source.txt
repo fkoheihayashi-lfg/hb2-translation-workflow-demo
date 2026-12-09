@@ -1,0 +1,6 @@
+Hello,
+
+Please confirm the booking for reference REF-7824.
+The quoted total is $840.00.
+
+Thank you.

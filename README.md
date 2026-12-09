@@ -29,3 +29,7 @@ python3 -B -m unittest discover -s tests -v
 **This demo.** The regression tests cover preview-to-payload equality, cancellation, designated values staying out of the request, repeated and overlapping matches, restoration, paragraph breaks, and rejecting corrupted replies. The demo replays one fixture and does not assess translation quality or detect sensitive text automatically.
 
 **Original HB2 application.** In a macOS VM, release `F7659BA2` received a live OpenAI chat response and translated a synthetic Word document into Japanese. It restored two protected values and saved a readable 25-point PDF. A Claude authentication check returned HTTP 401, so live Claude chat and translation success were unverified. This separate repository contains newly written demo code and synthetic fixtures. It does not include the native app, Word or PDF handling, or a live provider connection.
+
+## Safe sharing
+
+Use only the included synthetic email for demonstrations. The terminal prints the original and the restored translation; screenshots and saved transcripts can expose values that do not appear in the simulator request. The demo masks only the designated exact strings and never sends anything off-device. A matching placeholder count does not establish translation accuracy or preserve meaning, so review the final text before using it.
